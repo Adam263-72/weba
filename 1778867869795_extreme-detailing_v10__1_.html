@@ -251,6 +251,30 @@ button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 [data-lang="ar"] .mobile-menu-wa { font-family: 'Tajawal', sans-serif; letter-spacing: 0; flex-direction: row-reverse; }
 .mobile-menu-wa:hover { transform: translateY(-2px); box-shadow: 0 0 28px rgba(37,211,102,.6); color: #fff !important; }
 
+
+/* Forced dark mode */
+#themeToggle{display:none !important;}
+html[data-theme="light"]{color-scheme:dark;}
+
+/* Featured interior card without image */
+.service-card-featured.no-photo{grid-template-columns:1fr;}
+.service-card-featured.no-photo .scf-photo{display:none;}
+
+/* Before/After keep structure, remove photos */
+.ba-real-img{background-image:none !important;}
+.ba-before.ba-real-img,.ba-after.ba-real-img{background:var(--bg-secondary) !important;}
+
+/* Mobile UX improvements */
+@media (max-width: 768px){
+  .controls-bar{padding:8px 14px;justify-content:center;}
+  #navbar{padding:14px 16px;}
+  #navbar.scrolled{padding:12px 16px;}
+  .section{padding:64px 16px;}
+  .hero-inner{padding:120px 16px 48px;}
+  .hero-para{max-width:100%;}
+  .services-grid,.gallery-grid,.why-grid,.contact-grid{gap:14px;}
+}
+
 /* ══════════════════════════════════════
    HERO
 ══════════════════════════════════════ */
@@ -1571,7 +1595,7 @@ footer { background: var(--bg-secondary); border-top: 1px solid var(--border); p
         </article>
       </div>
       <div class="glow-wrapper service-featured reveal" style="border-radius:12px;"><div class="glow-border" aria-hidden="true"></div>
-        <div class="service-card-featured">
+        <div class="service-card-featured no-photo">
           <!-- Photo half -->
           <div class="scf-photo">
             <div class="scf-photo-img" id="scfInteriorPhoto"></div>
@@ -1579,13 +1603,13 @@ footer { background: var(--bg-secondary); border-top: 1px solid var(--border); p
           </div>
           <!-- Content half -->
           <div class="scf-content">
-            <div class="scf-overline" data-en="DEEP CLEAN EXPERIENCE" data-ar="تجربة التنظيف العميق">DEEP CLEAN EXPERIENCE</div>
-            <div class="scf-title" data-en="INTERIOR DEEP DETAILING" data-ar="التفصيل الداخلي العميق">INTERIOR DEEP DETAILING</div>
-            <p class="scf-desc" data-en="A complete interior restoration taken to the next level. Every surface meticulously cleaned, conditioned and refined — from dashboard to door panels, seats to vents." data-ar="ترميم داخلي شامل يُرفع إلى مستوى آخر. كل سطح يُنظَّف بدقة متناهية ويُعالَج ويُصقَل — من لوحة القيادة إلى الأبواب والمقاعد والفتحات.">A complete interior restoration taken to the next level. Every surface meticulously cleaned, conditioned and refined — from dashboard to door panels, seats to vents.</p>
+            <div class="scf-overline" data-en="DEEP CLEAN EXPERIENCE" data-ar="تجربة تنظيف عميق متكاملة">DEEP CLEAN EXPERIENCE</div>
+            <div class="scf-title" data-en="INTERIOR DEEP DETAILING" data-ar="تنظيف داخلي عميق">INTERIOR DEEP DETAILING</div>
+            <p class="scf-desc" data-en="A complete interior restoration taken to the next level. Every surface meticulously cleaned, conditioned and refined — from dashboard to door panels, seats to vents." data-ar="خدمة تنظيف داخلي شاملة تعيد المقصورة لحالة مرتبة ونظيفة. ننظّف كل سطح بعناية، من الطبلون والأبواب إلى المقاعد وفتحات المكيّف.">A complete interior restoration taken to the next level. Every surface meticulously cleaned, conditioned and refined — from dashboard to door panels, seats to vents.</p>
             <ul class="scf-bullets">
-              <li data-en="Seats, carpets &amp; upholstery steam clean" data-ar="تنظيف بالبخار للمقاعد والسجاد والتنجيد">Seats, carpets &amp; upholstery steam clean</li>
-              <li data-en="Dashboard, console &amp; vent detailing" data-ar="تفصيل لوحة القيادة والكونسول والفتحات">Dashboard, console &amp; vent detailing</li>
-              <li data-en="Leather conditioning &amp; odour elimination" data-ar="ترطيب الجلد وإزالة الروائح">Leather conditioning &amp; odour elimination</li>
+              <li data-en="Seats, carpets &amp; upholstery steam clean" data-ar="تنظيف بالبخار للمقاعد والسجاد والفرش">Seats, carpets &amp; upholstery steam clean</li>
+              <li data-en="Dashboard, console &amp; vent detailing" data-ar="تنظيف دقيق للطبلون والكونسول والفتحات">Dashboard, console &amp; vent detailing</li>
+              <li data-en="Leather conditioning &amp; odour elimination" data-ar="معالجة الجلد وإزالة الروائح">Leather conditioning &amp; odour elimination</li>
             </ul>
             <a href="https://wa.me/9613865618" target="_blank" class="scf-cta" data-en="BOOK THIS SERVICE" data-ar="احجز هذه الخدمة">
               BOOK THIS SERVICE
@@ -1612,9 +1636,9 @@ footer { background: var(--bg-secondary); border-top: 1px solid var(--border); p
   <div class="section-inner">
     <div class="gallery-header">
       <div class="section-overline" style="justify-content:center;" data-en="TRANSFORMATIONS" data-ar="تحولات مذهلة">TRANSFORMATIONS</div>
-      <h2 class="gallery-h2" id="gallery-heading" data-en="THE EXTREME DIFFERENCE" data-ar="الفرق المتطرف">THE EXTREME DIFFERENCE</h2>
+      <h2 class="gallery-h2" id="gallery-heading" data-en="THE EXTREME DIFFERENCE" data-ar="الفرق الواضح">THE EXTREME DIFFERENCE</h2>
     </div>
-    <span class="gallery-sub" data-en="Results speak louder than promises." data-ar="النتائج تتكلم أعلى من الوعود.">Results speak louder than promises.</span>
+    <span class="gallery-sub" data-en="Results speak louder than promises." data-ar="النتائج تتحدث بوضوح أكثر من أي وعود.">Results speak louder than promises.</span>
     <div class="gallery-grid">
       <div class="glow-wrapper reveal" style="border-radius:8px;"><div class="glow-border" aria-hidden="true"></div>
         <div class="gallery-card" style="position:relative;z-index:1;">
